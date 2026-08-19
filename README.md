@@ -1,3 +1,5 @@
+
+
 ### Debugging
 If you are trying to debug the code generation part of the compiler (and would like to see which WebAssembly instructions are getting generated) I recommend downloading [wabt](https://github.com/WebAssembly/wabt), the WebAssembly binary toolkit.
 It contains the command-line tool `wasm2wat` which can be used like such (assuming you have added the toolkit to your PATH variable):
@@ -18,5 +20,5 @@ It would also be more helpful if messages provided by errors included more speci
 
 A lot of the compiler passes operate heavily on types and transforming and validating different type annotations.
 Some of my initial code was inconsistent with the naming, but presently I am naming variables in new code (and trying to update older code) according to the following rules:
-- No variables named named after keywords in Rust, such as `type` or `fn`
+- No variables named after keywords in Rust, such as `type` or `fn`
 - The variable name `typ` alone is okay, but in all other cases the phrase `type` should be spelled out, e.g. `type_vec` or `inner_type`, not `typ_vec` or `inner_typ`.
